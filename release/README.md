@@ -2,7 +2,7 @@
 
 A reviewed question-answering and retrieval benchmark over three 3GPP Release 19 NR specifications (84 questions in this freeze). Every question is tied to cited evidence passages. The clause or table identifier is the primary evidence locator.
 
-> **Status: draft.** This freeze contains only the 84 approved items whose wording did not overlap verbatim with the specification text. 382 further approved items are held back until their reworded answers are reviewed against the evidence. Remaining before publishing `v1.0`: the push to GitHub and the Zenodo archive.
+> **Status: v1.0 released.** This freeze contains only the 84 approved items whose wording did not overlap verbatim with the specification text. 382 further approved items are held back until their reworded answers are reviewed against the evidence. Archived as `v1.0` on Zenodo (DOI below).
 
 ## Files
 
@@ -78,4 +78,15 @@ The 3GPP specification text itself is third-party material (© 3GPP Organization
 
 ## Citation
 
-Add the version-specific Zenodo DOI for `v1.0` here after archiving, and use the same DOI in the thesis and the Hugging Face dataset card.
+Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.5281/zenodo.25446616) (all versions: 10.5281/zenodo.25446615). Use this DOI in the thesis and the Hugging Face dataset card.
+
+```bibtex
+@dataset{rajabhupati_tspec_llm_benchmark_2026,
+  author  = {Rajabhupati},
+  title   = {TSpec-LLM 3GPP Benchmark v1.0 (84 reviewed questions)},
+  year    = {2026},
+  version = {v1.0},
+  doi     = {10.5281/zenodo.25446616},
+  url     = {https://doi.org/10.5281/zenodo.25446616}
+}
+```
