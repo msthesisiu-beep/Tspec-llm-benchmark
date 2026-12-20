@@ -78,7 +78,7 @@ The 3GPP specification text itself is third-party material (© 3GPP Organization
 
 ## Citation
 
-Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.5281/zenodo.25446616) (all versions: 10.5281/zenodo.25446615). Use this DOI in the thesis and the Hugging Face dataset card.
+Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.5281/zenodo.25446616) (all versions: 10.5281/zenodo.25446615).
 
 ```bibtex
 @dataset{rajabhupati_tspec_llm_benchmark_2026,

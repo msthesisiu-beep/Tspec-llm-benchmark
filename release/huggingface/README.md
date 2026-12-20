@@ -47,7 +47,7 @@ Question types: single-passage 27, procedure-condition 27, multi-evidence 20, ta
 
 ## Question-generation process
 
-Candidate questions were drafted from passages located in the official specification DOCX files, then curated and expanded through successive review rounds (see `src/g3pp_benchmark/review*.py`). Each question lists the required answer facts and, per fact, the evidence IDs that support it (OR across groups, AND within a group). Multi-evidence questions cite every supporting passage.
+Candidate questions were drafted from passages located in the official specification DOCX files, then curated and expanded through successive review rounds (see `src/g3pp_benchmark/review*.py` in the GitHub repository). Each question lists the required answer facts and, per fact, the evidence IDs that support it (OR across groups, AND within a group). Multi-evidence questions cite every supporting passage.
 
 ## Review method
 
@@ -62,6 +62,8 @@ Each item was reviewed in a review form against five criteria: question clarity,
 * **Local PDF locator (secondary):** `local_pdf_locator` gives physical PDF page, printed page label and character offsets within the page text. These come from PDFs the author converted locally, not from official 3GPP PDFs. Recipe: LibreOffice headless `--convert-to pdf`, run twice with identical output; pages are 1-based; offsets are 0-based characters in the page text extracted by PyMuPDF. Other conversions may paginate differently; rely on the clause or table ID instead.
 
 ## Reproduce
+
+The scripts live in the GitHub repository: https://github.com/msthesisiu-beep/Tspec-llm-benchmark (tag `v1.0`). Run the commands below there.
 
 ```bash
 pip install -e ".[dev]"
@@ -94,11 +96,11 @@ Source documents are 3GPP specifications (© 3GPP Organizational Partners), obta
 
 Verified at TSpec-LLM commit `2deccaebf031bb1eb063dcc87cc4392eb37a71a7`: the dataset card declares CC-BY-NC-4.0, but the repository `LICENSE` file is the CC-BY-NC-SA-4.0 text. The two conflict, so the more restrictive ShareAlike reading is applied (it also satisfies the NonCommercial term).
 
-The 3GPP specification text itself is third-party material (© 3GPP Organizational Partners) and is not redistributed here; it must be obtained from the official archive (see Reproduce). The pipeline code in this repository is licensed separately under Apache-2.0 (root `LICENSE`).
+The 3GPP specification text itself is third-party material (© 3GPP Organizational Partners) and is not redistributed here; it must be obtained from the official archive (see Reproduce). The pipeline code is in the GitHub repository (https://github.com/msthesisiu-beep/Tspec-llm-benchmark) and is licensed separately under Apache-2.0.
 
 ## Citation
 
-Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.5281/zenodo.25446616) (all versions: 10.5281/zenodo.25446615). Use this DOI in the thesis and the Hugging Face dataset card.
+Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.5281/zenodo.25446616) (all versions: 10.5281/zenodo.25446615).
 
 ```bibtex
 @dataset{rajabhupati_tspec_llm_benchmark_2026,
