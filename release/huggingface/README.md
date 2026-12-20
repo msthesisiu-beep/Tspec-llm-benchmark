@@ -18,7 +18,7 @@ source_datasets:
   - rasoul-nikbakht/TSpec-LLM
 ---
 
-# 3GPP Release 19 NR Benchmark (v1.0 draft, 84-item freeze)
+# 3GPP Release 19 NR Benchmark (v1.0, 84-item release)
 
 A reviewed question-answering and retrieval benchmark over three 3GPP Release 19 NR specifications (84 questions in this freeze). Every question is tied to cited evidence passages. The clause or table identifier is the primary evidence locator.
 
