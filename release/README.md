@@ -82,7 +82,7 @@ Version-specific DOI for `v1.0`: [10.5281/zenodo.25446616](https://doi.org/10.52
 
 ```bibtex
 @dataset{rajabhupati_tspec_llm_benchmark_2026,
-  author  = {Rajabhupati},
+  author  = {Rajabhupati, K S},
   title   = {TSpec-LLM 3GPP Benchmark v1.0 (84 reviewed questions)},
   year    = {2026},
   version = {v1.0},
