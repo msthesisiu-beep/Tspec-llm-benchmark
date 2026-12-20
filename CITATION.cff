@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the version-specific Zenodo record."
+title: "TSpec-LLM 3GPP Benchmark v1.0 (84 reviewed questions)"
+version: "v1.0"
+type: dataset
+doi: 10.5281/zenodo.25446616
+date-released: "2026-12-20"
+authors:
+  - family-names: "Rajabhupati"
+    given-names: "K S"
+repository-code: "https://github.com/msthesisiu-beep/Tspec-llm-benchmark"
+license: CC-BY-NC-SA-4.0
+abstract: >-
+  84 reviewed questions on three 3GPP Release 19 specifications (TS 38.104,
+  TS 38.523-1, TS 38.799), with clause/table evidence citations. Single-reviewer
+  validation. Data under CC BY-NC-SA 4.0; pipeline code under Apache-2.0.
+  3GPP specification text is not included.
+references:
+  - type: dataset
+    title: "TSpec-LLM"
+    authors:
+      - family-names: "Nikbakht"
+        given-names: "Rasoul"
+    url: "https://huggingface.co/datasets/rasoul-nikbakht/TSpec-LLM"
+    version: "2deccaebf031bb1eb063dcc87cc4392eb37a71a7"
