@@ -1,0 +1,57 @@
+benchmark_name: "3GPP-Rel19-KGQA"
+release: "Release 19"
+series:
+  - "38"
+target_gold_questions: 500
+target_kg_gold_entities: 1000
+target_kg_gold_relations: 750
+target_gold_graph_paths: 100
+minimum_specifications: 15
+single_hop_percentage: 65
+multi_hop_percentage: 30
+table_figure_percentage: 5
+minimum_cross_spec_questions: 50
+minimum_human_reviewers: 2
+random_seed: 42
+
+paths:
+  tspec_root: "../3GPP-clean/Rel-19"
+  canonical_root: "data/raw/canonical_pdfs"
+  manifest: "data/input/source_manifest.csv"
+  interim_root: "data/interim"
+  review_root: "data/review"
+  gold_root: "data/gold"
+  reports_root: "data/reports"
+
+manifest:
+  required_columns:
+    - document_id
+    - release
+    - series
+    - specification_type
+    - specification_number
+    - specification_title
+    - specification_version
+    - source_filename
+    - source_format
+    - local_source_path
+    - official_document_url
+    - official_archive_url
+    - publication_date
+    - canonical_pdf_path
+    - notes
+  optional_value_columns:
+    - official_archive_url
+    - publication_date
+    - notes
+  allowed_source_formats:
+    - pdf
+    - docx
+    - md
+    - markdown
+  require_source_files_to_exist: true
+
+pilot:
+  target_questions: 10
+  deterministic: true
+  require_human_review: true

@@ -1,0 +1,163 @@
+{
+  "policy_id": "rel19-reduced-scope-v1",
+  "schema_version": 1,
+  "excluded_fragment": "38523-1-j00_s07011326-s070114.docx",
+  "exclusion_reason": "Markdown coverage 81.25064200% is below 95%; incomplete legacy equation/image provenance. Temporary fragment exclusion, not a full-spec exclusion.",
+  "baseline_audit": "data/interim/alignment_recovery_v3_full",
+  "exclusion_baseline": "data/interim/legacy_deep_analysis_v1",
+  "pinned_files": {
+    "data/interim/alignment_recovery_v3_full/summary.json": "70e88808be301b23666056e409c4f1be67f70a7a83ff6f3125afde2560aef83e",
+    "data/interim/alignment_recovery_v3_full/page_text.parquet": "b48ce35078efdc0d505369311f2a351964c43bb8dd38d691d1187ef647bd5b59",
+    "data/interim/alignment_recovery_v3_full/paragraph_provenance.parquet": "4b9f3ff56584a07465b6390cf0343983ffe657fd952fc0dced743e3c1b86469f",
+    "data/interim/alignment_recovery_v3_full/clause_page_map.parquet": "f795956e3e6539c5d71462212076fd3bf7ea605e4da5e1c58366d4d86413e28f",
+    "data/interim/alignment_recovery_v3_full/evidence_passages.jsonl": "1200b8e3de706f2436ec66350d96073ef642183d63fd9612de1ca1c846bf9dc2",
+    "data/interim/alignment_recovery_v3_full/unresolved_passages.jsonl": "a14e3eb5e37ab8094a06bd3810ce4053ed5e87a7e679097036351c319ff73468",
+    "data/interim/alignment_recovery_v3_full/markdown_pdf_alignment.jsonl": "f5f468177ecebc119d399e18a048f292ad5730168ba57ca2724f7136f55d3946",
+    "data/interim/legacy_deep_analysis_v1/summary.json": "1a5eecce5786d8801f88a732bb81e578040bedecea4c0db76cd877eaba3ab442",
+    "data/interim/legacy_deep_analysis_v1/page_text.parquet": "627f981e5bbc6c2774fcd0f6fdf160eb503c4cc071e6876723a237aa90c832d9",
+    "data/interim/legacy_deep_analysis_v1/paragraph_provenance.parquet": "547252affd76221e43d2bd9e95c51e213f5c92377ef718e692e148db992779c3",
+    "data/interim/legacy_deep_analysis_v1/clause_page_map.parquet": "5f5478748de486ed6e9ea9797500405f499320cbec410900284bb987f8dd3ccc",
+    "data/interim/legacy_deep_analysis_v1/evidence_passages.jsonl": "f7a55711fed70836a556dd7cf4c18919b977c6d766fd4e420da9c9c595c19ec2",
+    "data/interim/legacy_deep_analysis_v1/unresolved_passages.jsonl": "71ce40ea06eebed5c12ac2a6cc674e3f1b0276bd35d935afc9baee27701fd193",
+    "data/interim/legacy_deep_analysis_v1/markdown_pdf_alignment.jsonl": "47a7448ae11fdacbbd18d410bc0e508e3014cb506b9b555b07e35c65f336502a",
+    "data/input/source_manifest.csv": "0b824a786b32a9af481991dd3c7684de6f02e4c4575fdbb0628ca5f46f3a62f8",
+    "data/interim/pilot_conversion_results.json": "416fa2bf80fc8ea0ded1d71810efbba2d877e77752f6707f0c5990be3d038fc7",
+    "config/benchmark.yaml": "acc51fa94996eb45b95147f830133a0d8007cd7084701201064fe3ba34c715cc"
+  },
+  "included_components": [
+    {
+      "source_filename": "38104-j00.docx",
+      "source_sha256": "10bbce410490ce2155781759eb5e0ab5ab3bcc317a229352816c40592b9eca68",
+      "document_id": "DOC-2C3A4BCA600F5611764A",
+      "specification_number": "38.104",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "55e5a4309a52de538532a0553b9b6e15863b8bc2b3121b1aa6733241ad9d4429",
+      "first_page": 1,
+      "last_page": 415
+    },
+    {
+      "source_filename": "38523-1-j00_cover.docx",
+      "source_sha256": "d2abf03a7d03c6b5ecd69414d72c3d5dd8626f512e20a518e6b48c609b2d46ce",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 1,
+      "last_page": 37
+    },
+    {
+      "source_filename": "38523-1-j00_s00-s06.docx",
+      "source_sha256": "1b9d28bc92f773ab6aa53da180fbf96faef0313a2f162a443e3cbe84cfc564dc",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 38,
+      "last_page": 764
+    },
+    {
+      "source_filename": "38523-1-j00_s0701-s070112.docx",
+      "source_sha256": "3f62bf64b81b155ed1c00ad7c571ad154fe7e993b18ce96165930fe5bad764c6",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 765,
+      "last_page": 1089
+    },
+    {
+      "source_filename": "38523-1-j00_s070113-s07011325.docx",
+      "source_sha256": "f8ec4ec3daed1cbab6bf39d1cd502b9c711e6705409dc129d2ddb8419c689e99",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 1090,
+      "last_page": 1356
+    },
+    {
+      "source_filename": "38523-1-j00_s070115-s07014.docx",
+      "source_sha256": "06911f30e1c897e016c59ff6f15af8c9a3cde87a291bfe44da3e74220a3fac6d",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 1513,
+      "last_page": 2182
+    },
+    {
+      "source_filename": "38523-1-j00_s08-s0814.docx",
+      "source_sha256": "fcf45869fa74a08aa6c11da931413e09def5cfd7208b2dcd118ce6138fd876aa",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 2183,
+      "last_page": 2818
+    },
+    {
+      "source_filename": "38523-1-j00_s0815-s08161.docx",
+      "source_sha256": "c752dc68cf0b5c428f5797ac585b33ca41671c2144a490225b1ed9948b04f9d0",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 2819,
+      "last_page": 3398
+    },
+    {
+      "source_filename": "38523-1-j00_s08162-s0827.docx",
+      "source_sha256": "6ecc82bd5ae42106f38639a89ece0f40256ea0ede0e596b1cbcd0b19d2d259ed",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 3399,
+      "last_page": 4660
+    },
+    {
+      "source_filename": "38523-1-j00_s09-s103.docx",
+      "source_sha256": "e0cfc4ae815e4e8d1c6c3ae02b0efe604590f10ad72d9e115512aa59db83619f",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 4661,
+      "last_page": 5264
+    },
+    {
+      "source_filename": "38523-1-j00_s104-s11.docx",
+      "source_sha256": "5f8969c728d5c8d1cea7509510404add9e9a6ddb3b2c777265fac0d3c24d9a3c",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 5265,
+      "last_page": 5897
+    },
+    {
+      "source_filename": "38523-1-j00_s12-s14.docx",
+      "source_sha256": "eafb8933ceac67e935950a790e914ea4072ada1bd9c7daba6259efd8d025136a",
+      "document_id": "DOC-89D28E5FE02BD1083A7B",
+      "specification_number": "38.523-1",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "e2f12d9fa33fe0ee9a6cf77700f09f31a4235873d2d82823733373e08c11f5b0",
+      "first_page": 5898,
+      "last_page": 6928
+    },
+    {
+      "source_filename": "38799-j00.docx",
+      "source_sha256": "729fe2eb551122bd6905a7072499db7d9c68a6bdbcda19b9335b7f71ec823a06",
+      "document_id": "DOC-6175C58A06FA23DD6582",
+      "specification_number": "38.799",
+      "specification_version": "19.0.0",
+      "canonical_pdf_sha256": "34a1afaa4974ce90996ef722c494ed5907511e70321950fa531de19e3c1076da",
+      "first_page": 1,
+      "last_page": 25
+    }
+  ],
+  "minimum_coverage": 0.95,
+  "pilot_size": 5,
+  "minimum_human_reviewers": 2,
+  "review_policy": "Five definition questions; two or more distinct human reviewers per question. Every decision must approve before scaling candidates. No automatic gold promotion."
+}

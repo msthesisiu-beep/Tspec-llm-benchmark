@@ -1,0 +1,116 @@
+entity_types:
+  NetworkFunction:
+    description: "A named logical network function explicitly identified by source text."
+    inclusion_criteria:
+      - "The span names a network-side function or entity in the source."
+    exclusion_criteria:
+      - "Do not infer a function from an acronym or role not defined in the evidence."
+    positive_examples: ["<source-attested function name>"]
+    counterexamples: ["A generic actor not identified as a network function"]
+    normalization_rules: ["Trim surrounding punctuation; preserve source terminology."]
+    alias_rules: ["Add an alias only when the source explicitly equates the forms."]
+  ProtocolOrInterface:
+    description: "A named protocol, reference point, or interface explicitly in evidence."
+    inclusion_criteria:
+      - "The source identifies the item as a protocol, interface, or reference point."
+    exclusion_criteria:
+      - "Do not type an unexplained acronym based on external knowledge."
+    positive_examples: ["<source-attested protocol or interface>"]
+    counterexamples: ["An unexplained acronym"]
+    normalization_rules: ["Preserve capitalization and punctuation of official names."]
+    alias_rules: ["Record abbreviations only when their expansion is source-supported."]
+  SpecificationClause:
+    description: "A clause or subclause identified by a heading in a pinned source."
+    inclusion_criteria:
+      - "A clause number and heading are present in the source document."
+    exclusion_criteria:
+      - "Do not derive clause numbering from a Markdown page or external copy."
+    positive_examples: ["<verified clause number and title>"]
+    counterexamples: ["An unnumbered paragraph"]
+    normalization_rules: ["Preserve the exact clause number; normalize heading whitespace."]
+    alias_rules: ["No aliases unless explicitly defined in the source."]
+  Procedure:
+    description: "A named or explicitly described sequence of actions in evidence."
+    inclusion_criteria:
+      - "Evidence identifies a procedure or gives its ordered steps."
+    exclusion_criteria:
+      - "Do not infer a procedure from an isolated action."
+    positive_examples: ["<source-attested procedure>"]
+    counterexamples: ["An action with no procedural context"]
+    normalization_rules: ["Preserve source procedure name and numbering."]
+    alias_rules: ["Aliases require an explicit equivalence in the source."]
+  Parameter:
+    description: "A named parameter, timer, information element, or value-bearing field."
+    inclusion_criteria:
+      - "Evidence names the parameter or field and supports its role."
+    exclusion_criteria:
+      - "Do not infer units, ranges, or defaults absent from evidence."
+    positive_examples: ["<source-attested parameter>"]
+    counterexamples: ["A numeric literal without an identified parameter"]
+    normalization_rules: ["Preserve exact spelling, units, and case."]
+    alias_rules: ["Normalize abbreviations only when explicitly expanded."]
+
+relations:
+  uses:
+    direction: directed
+    definition: "Evidence states that the subject uses the object."
+    permitted_subject_types: [NetworkFunction, Procedure]
+    permitted_object_types: [ProtocolOrInterface, Parameter, Procedure]
+    required_evidence_conditions: ["Direct statement in the pinned source."]
+    positive_examples: ["<subject> uses <object> (only if stated in evidence)"]
+    counterexamples: ["Co-occurrence without an explicit use relation"]
+    inverse_permitted: false
+  references:
+    direction: directed
+    definition: "A source explicitly cites or points to the object."
+    permitted_subject_types: [SpecificationClause, Procedure, NetworkFunction]
+    permitted_object_types: [SpecificationClause, ProtocolOrInterface, Parameter]
+    required_evidence_conditions: ["The reference is explicit and locatable."]
+    positive_examples: ["<clause> refers to <identified clause>"]
+    counterexamples: ["Two clauses discussing a similar topic"]
+    inverse_permitted: false
+  depends_on:
+    direction: directed
+    definition: "Evidence explicitly makes the subject dependent on the object."
+    permitted_subject_types: [Procedure, NetworkFunction, Parameter]
+    permitted_object_types: [Procedure, Parameter, ProtocolOrInterface]
+    required_evidence_conditions: ["Dependency is stated, not inferred from order."]
+    positive_examples: ["<subject> depends on <object> (if explicitly stated)"]
+    counterexamples: ["A parameter appearing near a procedure"]
+    inverse_permitted: false
+  specifies:
+    direction: directed
+    definition: "A clause specifies the subject or the subject's behavior."
+    permitted_subject_types: [SpecificationClause]
+    permitted_object_types: [NetworkFunction, ProtocolOrInterface, Procedure, Parameter]
+    required_evidence_conditions: ["The clause directly defines or specifies the object."]
+    positive_examples: ["<clause> specifies <source-attested item>"]
+    counterexamples: ["A clause merely mentions the item"]
+    inverse_permitted: false
+  connected_to:
+    direction: directed
+    definition: "Evidence explicitly states a connection between two components."
+    permitted_subject_types: [NetworkFunction, ProtocolOrInterface]
+    permitted_object_types: [NetworkFunction, ProtocolOrInterface]
+    required_evidence_conditions: ["The connection and both endpoints are explicit."]
+    positive_examples: ["<component> is connected to <component> (if stated)"]
+    counterexamples: ["Components appearing in the same architecture figure only"]
+    inverse_permitted: true
+  constrains:
+    direction: directed
+    definition: "The subject imposes an explicit limit or condition on the object."
+    permitted_subject_types: [SpecificationClause, Parameter, Procedure]
+    permitted_object_types: [Parameter, Procedure, NetworkFunction]
+    required_evidence_conditions: ["The limiting condition is directly stated."]
+    positive_examples: ["<source> constrains <item> (if stated)"]
+    counterexamples: ["A value with no stated limiting effect"]
+    inverse_permitted: false
+  supersedes:
+    direction: directed
+    definition: "A source explicitly states that one version or item supersedes another."
+    permitted_subject_types: [SpecificationClause, Procedure, Parameter]
+    permitted_object_types: [SpecificationClause, Procedure, Parameter]
+    required_evidence_conditions: ["Supersession is explicit and versions are pinned."]
+    positive_examples: ["<item> supersedes <item> (if stated)"]
+    counterexamples: ["A newer version without an explicit supersession statement"]
+    inverse_permitted: false

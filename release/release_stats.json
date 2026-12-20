@@ -1,0 +1,22 @@
+{
+  "released_questions": 84,
+  "by_specification": {
+    "38.104": 21,
+    "38.799": 22,
+    "38.523-1": 41
+  },
+  "by_question_type": {
+    "table-parameter": 10,
+    "multi-evidence": 20,
+    "single-passage": 27,
+    "procedure-condition": 27
+  },
+  "reference_answer_status": {
+    "ok": 84
+  },
+  "independently_checked": 0,
+  "single_reviewer_only": 84,
+  "reviewers": [
+    "Rajabhupati"
+  ]
+}

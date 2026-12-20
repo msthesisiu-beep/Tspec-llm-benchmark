@@ -1,0 +1,15 @@
+# Model calls are optional. No provider or model memory is evidence.
+generation:
+  enabled: false
+  provider: null
+  model: null
+  temperature: 0
+validation:
+  enabled: false
+  provider: null
+  model: null
+  temperature: 0
+policy:
+  require_distinct_generation_and_validation_models: true
+  retain_prompts_and_model_versions: true
+  never_store_chain_of_thought: true

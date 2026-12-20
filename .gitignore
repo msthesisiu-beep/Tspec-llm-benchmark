@@ -1,0 +1,29 @@
+.env
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+data/interim/*
+data/review/*
+data/gold/*
+data/reports/*
+!data/interim/.gitkeep
+!data/review/.gitkeep
+!data/gold/.gitkeep
+!data/reports/.gitkeep
+
+# Bulk/derived data and licence-restricted sources stay out of Git
+data/raw/*
+data/reviews/*
+data/auxiliary/*
+data/reports/*
+!data/raw/.gitkeep
+.vscode/
+.cache/
+*.sqlite3*
+*.parquet
+
+# Locally rebuilt specification text (not redistributable)
+evidence_local/
